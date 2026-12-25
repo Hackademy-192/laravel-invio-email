@@ -1,0 +1,123 @@
+:root {
+    --colore-primario: #0b3d91;
+    --colore-primario-chiaro: #1e88e5;
+    --colore-accento: #ff8a00;
+    --colore-sfondo: #f5f7fb;
+    --colore-testo: #1f2937;
+    --colore-testo-attenuato: #6b7280;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--colore-sfondo);
+    color: var(--colore-testo);
+}
+
+.navbar-viaggi {
+    background-color: var(--colore-primario);
+}
+
+.navbar-viaggi .navbar-brand,
+.navbar-viaggi .nav-link {
+    color: #fff;
+}
+
+.navbar-viaggi .navbar-brand {
+    font-weight: 700;
+}
+
+.navbar-viaggi .nav-link:hover {
+    color: var(--colore-accento);
+}
+
+.navbar-viaggi .navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+.navbar-viaggi .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+.hero {
+    padding: 140px 0 120px;
+    color: #fff;
+    background: linear-gradient(135deg, var(--colore-primario) 0%, var(--colore-primario-chiaro) 60%, var(--colore-accento) 140%);
+}
+
+.hero h1 {
+    font-weight: 700;
+}
+
+.hero p {
+    opacity: 0.9;
+}
+
+.btn-accento {
+    background-color: var(--colore-accento);
+    color: #fff;
+    font-weight: 600;
+    border: none;
+}
+
+.btn-accento:hover {
+    background-color: #e67a00;
+    color: #fff;
+}
+
+.feature-box {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 32px 24px;
+    height: 100%;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.feature-icona {
+    font-size: 2.5rem;
+}
+
+.card-viaggio {
+    background-color: #fff;
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-viaggio:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(11, 61, 145, 0.18);
+}
+
+.banner-viaggio {
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.5rem;
+}
+
+.colore-0 { background: linear-gradient(135deg, #1e88e5, #0b3d91); }
+.colore-1 { background: linear-gradient(135deg, #ff8a00, #e65100); }
+.colore-2 { background: linear-gradient(135deg, #26a69a, #00695c); }
+
+.badge-durata {
+    background-color: #e8f0fe;
+    color: var(--colore-primario);
+    font-weight: 600;
+}
+
+.prezzo {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--colore-primario);
+}
+
+.testo-attenuato {
+    color: var(--colore-testo-attenuato);
+}
+
+footer {
+    border-top: 1px solid #e5e7eb;
+}
